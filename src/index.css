@@ -1,0 +1,207 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --forest: 36 78 59;
+    --deep: 23 59 48;
+    --marigold: 213 166 90;
+    --saffron: 229 185 67;
+    --coral: 232 121 82;
+    --coral-dark: 184 68 31;
+    --indigo: 54 59 115;
+    --ivory: 244 231 211;
+    --parchment: 247 240 223;
+    --card: 255 251 242;
+    --ink: 43 42 36;
+    --muted: 92 86 70;
+    --line: 226 212 184;
+    --sage: 227 232 216;
+    --brand: 36 78 59;
+    --on-accent: 43 42 36;
+  }
+
+  /* Dark theme: only neutrals and text-use colours change. forest, deep and ivory stay fixed
+     because they are used as button fills and as text on photographs. */
+  :root[data-theme='dark'] {
+    --brand: 150 205 172;
+    --parchment: 20 28 25;
+    --card: 28 39 35;
+    --ink: 236 231 218;
+    --muted: 176 172 158;
+    --line: 54 68 62;
+    --sage: 36 50 44;
+    --coral-dark: 240 150 118;
+    --indigo: 160 168 235;
+    --marigold: 224 182 112;
+  }
+  :root[data-theme='dark'] html, :root[data-theme='dark'] { color-scheme: dark; }
+
+  html {
+    color-scheme: light;
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    background-color: rgb(var(--parchment));
+    color: rgb(var(--ink));
+    font-family: 'Instrument Sans Variable', ui-sans-serif, system-ui, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Fraunces Variable', Georgia, ui-serif, serif;
+    letter-spacing: -0.01em;
+    line-height: 1.12;
+    font-weight: 600;
+  }
+
+  :focus-visible {
+    outline: 3px solid rgb(var(--indigo));
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+
+  .on-dark :focus-visible {
+    outline-color: rgb(var(--marigold));
+  }
+
+  ::selection {
+    background: rgb(var(--marigold) / 0.45);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}
+
+@layer components {
+  .skip-link {
+    position: absolute;
+    left: 0.75rem;
+    top: -4rem;
+    z-index: 100;
+    border-radius: 0.5rem;
+    background: rgb(var(--forest));
+    color: rgb(var(--ivory));
+    padding: 0.6rem 1rem;
+    font-weight: 600;
+  }
+  .skip-link:focus {
+    top: 0.75rem;
+  }
+
+  .btn,
+  .btn-primary,
+  .btn-accent,
+  .btn-coral,
+  .btn-secondary,
+  .btn-ghost {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 9999px;
+    padding: 0.55rem 1.25rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 1.2;
+    transition: background-color 0.15s, border-color 0.15s, transform 0.15s;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .btn:disabled,
+  .btn-primary:disabled,
+  .btn-accent:disabled,
+  .btn-coral:disabled,
+  .btn-secondary:disabled,
+  .btn-ghost:disabled,
+  [aria-disabled='true'].btn-primary,
+  [aria-disabled='true'].btn-secondary {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+  .btn-primary {
+    @apply bg-forest text-ivory hover:bg-deep;
+  }
+  .btn-accent {
+    @apply bg-marigold text-on-accent hover:bg-saffron;
+  }
+  .btn-coral {
+    @apply bg-coral text-on-accent hover:bg-saffron;
+  }
+  .btn-secondary {
+    @apply border border-forest/40 bg-card text-brand hover:border-forest hover:bg-sage;
+  }
+  .btn-ghost {
+    @apply text-brand hover:bg-sage;
+  }
+  .btn-sm {
+    min-height: 2.25rem;
+    padding: 0.35rem 0.9rem;
+    font-size: 0.875rem;
+  }
+
+  .card {
+    @apply rounded-2xl border border-line bg-card shadow-soft;
+  }
+  .eyebrow {
+    @apply text-xs font-bold uppercase tracking-[0.14em] text-coral-dark;
+  }
+  .hero-fade {
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 40%);
+    mask-image: linear-gradient(to right, transparent, #000 40%);
+  }
+
+  .field {
+    @apply min-h-11 w-full rounded-xl border border-line bg-card px-3 text-ink placeholder:text-muted;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-card px-2.5 py-0.5 text-xs font-semibold text-ink;
+  }
+  .prose-lab p {
+    margin: 0 0 0.9rem;
+    max-width: 68ch;
+  }
+  .prose-lab h2 {
+    margin: 2rem 0 0.6rem;
+    font-size: 1.5rem;
+  }
+  .prose-lab h3 {
+    margin: 1.5rem 0 0.4rem;
+    font-size: 1.15rem;
+  }
+  .prose-lab ul {
+    margin: 0 0 1rem 1.2rem;
+    list-style: disc;
+    max-width: 68ch;
+  }
+  .prose-lab li {
+    margin-bottom: 0.3rem;
+  }
+}
+
+@layer utilities {
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+
+/* Short windows (laptops): tighten the menu, and below that drop the scenic panel, so every page link stays visible. */
+@media (max-height: 940px) {
+  .sb-item { min-height: 1.7rem; padding-top: 0.1rem; padding-bottom: 0.1rem; }
+}
+@media (max-height: 880px) {
+  .sb-promo { display: none; }
+}
