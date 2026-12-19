@@ -1,0 +1,352 @@
+{
+  "schema": 1,
+  "animals": {
+    "human": {
+      "name": "Human (reference)",
+      "photos": [
+        {
+          "q": "human eye iris close-up macro"
+        },
+        {
+          "q": "human eye anatomy photograph"
+        }
+      ]
+    },
+    "dog": {
+      "name": "Dog",
+      "photos": [
+        {
+          "wiki": "Dog"
+        },
+        {
+          "q": "Canis lupus familiaris portrait"
+        }
+      ]
+    },
+    "cat": {
+      "name": "Domestic cat",
+      "photos": [
+        {
+          "wiki": "Cat"
+        },
+        {
+          "q": "Felis catus face close-up"
+        }
+      ]
+    },
+    "tiger": {
+      "name": "Tiger",
+      "photos": [
+        {
+          "wiki": "Tiger"
+        },
+        {
+          "q": "Panthera tigris face close-up"
+        }
+      ]
+    },
+    "deer": {
+      "name": "White-tailed deer",
+      "photos": [
+        {
+          "wiki": "White-tailed deer"
+        },
+        {
+          "q": "Odocoileus virginianus doe fawn"
+        }
+      ]
+    },
+    "horse": {
+      "name": "Horse",
+      "photos": [
+        {
+          "wiki": "Horse"
+        },
+        {
+          "q": "Equus caballus head portrait"
+        }
+      ]
+    },
+    "cattle": {
+      "name": "Cattle",
+      "photos": [
+        {
+          "wiki": "Cattle"
+        },
+        {
+          "q": "Bos taurus cow portrait"
+        }
+      ]
+    },
+    "rabbit": {
+      "name": "Rabbit",
+      "photos": [
+        {
+          "wiki": "European rabbit"
+        },
+        {
+          "q": "Oryctolagus cuniculus wild rabbit"
+        }
+      ]
+    },
+    "mouse": {
+      "name": "House mouse",
+      "photos": [
+        {
+          "wiki": "House mouse"
+        },
+        {
+          "q": "Mus musculus close-up"
+        },
+        {
+          "q": "supplied by project owner"
+        }
+      ]
+    },
+    "rat": {
+      "name": "Rat",
+      "photos": [
+        {
+          "wiki": "Brown rat"
+        },
+        {
+          "q": "Rattus norvegicus portrait"
+        }
+      ]
+    },
+    "squirrel": {
+      "name": "Ground squirrel",
+      "photos": [
+        {
+          "wiki": "Ground squirrel"
+        },
+        {
+          "q": "Spermophilus ground squirrel standing"
+        },
+        {
+          "q": "supplied by project owner"
+        }
+      ]
+    },
+    "honeybee": {
+      "name": "Honeybee",
+      "photos": [
+        {
+          "wiki": "Western honey bee"
+        },
+        {
+          "q": "Apis mellifera flower macro"
+        }
+      ]
+    },
+    "bumblebee": {
+      "name": "Bumblebee",
+      "photos": [
+        {
+          "wiki": "Bumblebee"
+        },
+        {
+          "q": "Bombus bumblebee flower macro"
+        }
+      ]
+    },
+    "butterfly": {
+      "name": "Japanese yellow swallowtail",
+      "photos": [
+        {
+          "wiki": "Papilio xuthus"
+        },
+        {
+          "q": "Papilio xuthus swallowtail butterfly"
+        }
+      ]
+    },
+    "dragonfly": {
+      "name": "Dragonfly",
+      "photos": [
+        {
+          "wiki": "Dragonfly"
+        },
+        {
+          "q": "dragonfly head compound eyes macro"
+        }
+      ]
+    },
+    "jumping-spider": {
+      "name": "Jumping spider",
+      "photos": [
+        {
+          "wiki": "Hasarius adansoni"
+        },
+        {
+          "q": "jumping spider eyes macro"
+        }
+      ]
+    },
+    "mantis-shrimp": {
+      "name": "Mantis shrimp",
+      "photos": [
+        {
+          "wiki": "Odontodactylus scyllarus"
+        },
+        {
+          "q": "peacock mantis shrimp eyes"
+        },
+        {
+          "q": "supplied by project owner"
+        }
+      ]
+    },
+    "goldfish": {
+      "name": "Goldfish",
+      "photos": [
+        {
+          "wiki": "Goldfish"
+        },
+        {
+          "q": "Carassius auratus goldfish aquarium"
+        },
+        {
+          "q": "supplied by project owner"
+        },
+        {
+          "q": "supplied by project owner"
+        }
+      ]
+    },
+    "zebrafish": {
+      "name": "Zebrafish",
+      "photos": [
+        {
+          "wiki": "Zebrafish"
+        },
+        {
+          "q": "Danio rerio zebrafish aquarium"
+        }
+      ]
+    },
+    "pigeon": {
+      "name": "Pigeon (rock dove)",
+      "photos": [
+        {
+          "wiki": "Rock dove"
+        },
+        {
+          "q": "Columba livia pigeon portrait"
+        }
+      ]
+    },
+    "chicken": {
+      "name": "Chicken",
+      "photos": [
+        {
+          "wiki": "Chicken"
+        },
+        {
+          "q": "Gallus gallus domesticus rooster hen portrait"
+        }
+      ]
+    },
+    "eagle": {
+      "name": "Eagle and other raptors",
+      "photos": [
+        {
+          "wiki": "Bald eagle"
+        },
+        {
+          "q": "golden eagle portrait"
+        }
+      ]
+    },
+    "owl": {
+      "name": "Tawny owl",
+      "photos": [
+        {
+          "wiki": "Tawny owl"
+        },
+        {
+          "q": "Strix aluco tawny owl face"
+        }
+      ]
+    },
+    "shark-octopus": {
+      "name": "Sharks and octopuses",
+      "photos": [
+        {
+          "wiki": "Great white shark"
+        },
+        {
+          "wiki": "Common octopus"
+        },
+        {
+          "q": "supplied by project owner"
+        },
+        {
+          "q": "supplied by project owner"
+        }
+      ]
+    }
+  },
+  "scenes": {
+    "hero-tiger": {
+      "q": "tiger face close-up eyes jungle",
+      "alt": "Close-up of a tiger looking at the camera"
+    },
+    "eye-human": {
+      "q": "human eye blue iris macro",
+      "alt": "Close-up of a human eye"
+    },
+    "eye-tiger": {
+      "q": "tiger eye close-up",
+      "alt": "Close-up of a tiger eye"
+    },
+    "butterfly-blue": {
+      "q": "blue morpho butterfly wings open",
+      "alt": "A blue and orange butterfly on a leaf"
+    },
+    "mountains-peaks": {
+      "q": "snow mountain peaks sunrise panorama",
+      "alt": "Mountain peaks at sunrise"
+    },
+    "lake-forest": {
+      "q": "mountain lake reflection autumn forest landscape",
+      "alt": "A lake with autumn forest and reflections"
+    },
+    "traffic-lights": {
+      "q": "traffic lights red amber green street",
+      "alt": "Traffic lights on a street"
+    },
+    "fruit-market": {
+      "q": "fruit market stall red green apples",
+      "alt": "Red and green fruit at a market"
+    },
+    "savanna": {
+      "q": "african savanna landscape acacia sunset",
+      "alt": "A savanna landscape with acacia trees"
+    },
+    "footer-landscape": {
+      "q": "misty pine forest mountains sunrise panorama",
+      "alt": "Misty pine forest and mountains"
+    },
+    "valley-forest": {
+      "q": "forested valley mountains summer landscape",
+      "alt": "A forested mountain valley"
+    },
+    "flower-meadow": {
+      "q": "wildflower meadow colourful summer",
+      "alt": "A meadow full of wildflowers beside a pond"
+    },
+    "parrot-macaw": {
+      "q": "supplied by project owner",
+      "alt": "A red-and-green macaw perched on a branch"
+    },
+    "parrot-green": {
+      "q": "supplied by project owner",
+      "alt": "A green parrot with a red beak on a grey branch"
+    },
+    "sunset-wetland": {
+      "q": "supplied by project owner",
+      "alt": "A stream winding through a meadow under a pink sunset sky"
+    }
+  }
+}
