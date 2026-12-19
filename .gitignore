@@ -1,5 +1,34 @@
-node_modules
-dist
-.vercel
+﻿# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+build/
+coverage/
+*.local
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & caches
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
 *.log
+.eslintcache
+.cache/
+
+# Playwright / test artifacts
+test-results/
+playwright-report/
+blob-report/
+
+# Editor & OS files
 .DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
