@@ -1,0 +1,520 @@
+{
+ "scenes/eye-tiger.jpg": {
+  "title": "eye-tiger",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "scenes/eye-human.jpg": {
+  "title": "eye-human",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "scenes/hero-tiger.jpg": {
+  "title": "hero-tiger",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "scenes/butterfly-blue.jpg": {
+  "title": "butterfly-blue",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "scenes/mountains-peaks.jpg": {
+  "title": "mountains-peaks",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "scenes/valley-forest.jpg": {
+  "title": "valley-forest",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "scenes/lake-forest.jpg": {
+  "title": "lake-forest",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "scenes/traffic-lights.jpg": {
+  "title": "traffic-lights",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "scenes/fruit-market.jpg": {
+  "title": "fruit-market",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "scenes/savanna.jpg": {
+  "title": "savanna",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "scenes/footer-landscape.jpg": {
+  "title": "footer-landscape",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/human-1.jpg": {
+  "title": "human-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/dog-1.jpg": {
+  "title": "dog-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/cat-1.jpg": {
+  "title": "cat-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/tiger-1.jpg": {
+  "title": "tiger-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/deer-1.jpg": {
+  "title": "deer-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/horse-1.jpg": {
+  "title": "horse-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/cattle-1.jpg": {
+  "title": "cattle-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/rabbit-1.jpg": {
+  "title": "rabbit-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/mouse-2.jpg": {
+  "title": "mouse-2",
+  "author": "Tom Myers / National Pest Management Association (credit as printed on the image)",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/mouse-1.jpg": {
+  "title": "mouse-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/squirrel-1.jpg": {
+  "title": "squirrel-1",
+  "author": "Simone Heinrich (signature on the image)",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/honeybee-1.jpg": {
+  "title": "honeybee-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/bumblebee-1.jpg": {
+  "title": "bumblebee-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/butterfly-1.jpg": {
+  "title": "butterfly-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/dragonfly-1.jpg": {
+  "title": "dragonfly-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/jumping-spider-1.jpg": {
+  "title": "jumping-spider-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/mantis-shrimp-1.jpg": {
+  "title": "mantis-shrimp-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/goldfish-1.jpg": {
+  "title": "goldfish-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/zebrafish-1.jpg": {
+  "title": "zebrafish-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/pigeon-1.jpg": {
+  "title": "pigeon-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/chicken-1.jpg": {
+  "title": "chicken-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/eagle-1.jpg": {
+  "title": "eagle-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/owl-1.jpg": {
+  "title": "owl-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/shark-octopus-1.jpg": {
+  "title": "shark-octopus-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/shark-octopus-2.jpg": {
+  "title": "shark-octopus-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/rat-1.jpg": {
+  "title": "animals/rat-1.jpg",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "scenes/flower-meadow.jpg": {
+  "title": "scenes/flower-meadow.jpg",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/eagle-2.jpg": {
+  "title": "eagle-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/owl-2.jpg": {
+  "title": "owl-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/chicken-2.jpg": {
+  "title": "chicken-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/pigeon-2.jpg": {
+  "title": "pigeon-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/goldfish-2.jpg": {
+  "title": "goldfish-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/mantis-shrimp-2.jpg": {
+  "title": "mantis-shrimp-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/jumping-spider-2.jpg": {
+  "title": "jumping-spider-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/butterfly-2.jpg": {
+  "title": "butterfly-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/bumblebee-2.jpg": {
+  "title": "bumblebee-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/honeybee-2.jpg": {
+  "title": "honeybee-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/squirrel-2.jpg": {
+  "title": "squirrel-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/squirrel-3.jpg": {
+  "title": "squirrel-3",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/rabbit-2.jpg": {
+  "title": "rabbit-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/cattle-2.jpg": {
+  "title": "cattle-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/horse-2.jpg": {
+  "title": "horse-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/tiger-2.jpg": {
+  "title": "tiger-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/cat-2.jpg": {
+  "title": "cat-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/dog-2.jpg": {
+  "title": "dog-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/shark-octopus-3.jpg": {
+  "title": "shark-octopus-3",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/shark-octopus-4.jpg": {
+  "title": "shark-octopus-4",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "scenes/parrot-macaw.jpg": {
+  "title": "parrot-macaw",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "scenes/parrot-green.jpg": {
+  "title": "parrot-green",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "scenes/sunset-wetland.jpg": {
+  "title": "sunset-wetland",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/human-2.jpg": {
+  "title": "human-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner (copied from web image search; licence not verified)",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/deer-2.jpg": {
+  "title": "deer-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner (copied from web image search; licence not verified)",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/zebra-1.jpg": {
+  "title": "zebra-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner (copied from web image search; licence not verified)",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/zebra-2.jpg": {
+  "title": "zebra-2",
+  "author": "Visible credit on the image: Janaka Edirisinghe",
+  "licence": "Supplied by the project owner (copied from web image search; licence not verified)",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/zebrafish-2.jpg": {
+  "title": "zebrafish-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner (copied from web image search; licence not verified)",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/dragonfly-2.jpg": {
+  "title": "dragonfly-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner (copied from web image search; licence not verified)",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/mouse-3.jpg": {
+  "title": "mouse-3",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner (copied from web image search; licence not verified)",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/elephant-1.jpg": {
+  "title": "elephant-1",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner (copied from web image search; licence not verified)",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/elephant-2.jpg": {
+  "title": "elephant-2",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner (copied from web image search; licence not verified)",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/elephant-3.jpg": {
+  "title": "elephant-3",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner (copied from web image search; licence not verified)",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/goldfish-3.jpg": {
+  "title": "goldfish-3",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner (copied from web image search; licence not verified)",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/goldfish-4.jpg": {
+  "title": "goldfish-4",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner (copied from web image search; licence not verified)",
+  "licenceUrl": "",
+  "source": ""
+ },
+ "animals/mantis-shrimp-3.jpg": {
+  "title": "mantis-shrimp-3",
+  "author": "Provided by the project owner",
+  "licence": "Supplied by the project owner (copied from web image search; licence not verified)",
+  "licenceUrl": "",
+  "source": ""
+ }
+}
